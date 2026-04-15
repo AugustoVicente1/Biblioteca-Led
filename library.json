@@ -1,0 +1,27 @@
+{
+    "name": "Led",
+    "Version": "1.0.0",
+    "description": "Biblioteca para controle nao bloqueante de LED com suporte a ligar, desligar, alternar, temporização e piscadas",
+    "keywords": [
+        "led",
+        "arduino",
+        "esp32",
+        "non-blocking"
+    ],
+    "authors": [
+        {
+            "name": "Augusto Vicente Santos",
+            "email": "augusto.v.santos@edu.senai.br"
+        }
+    ],
+    "license": "MIT",
+    "frameworks": [
+        "arduino"
+    ],
+    "platforms": [
+        "*"
+    ],
+    "headers": [
+        "LED.h"
+    ]
+}
